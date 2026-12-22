@@ -10,7 +10,7 @@ San Francisco, CA <> Buenos Aires, Argentina.
 
 #### What I worked on
 
-- 🔍 **[The Network](https://thenetwork.com)** — People search engine for research and discovery *(Nov 2024 – Present)*
+- 🔍 **[The Network](https://thenetwork.com)** — People search engine for research and discovery *(Nov 2024 – Dec 2026)*
 - 🛠 **Head of Data Engineering** at [Paretisa](https://paretisa.com) *(acquired by [Revelo](https://revelo.com))*
 - 🎓 **Assistant Professor** of Cryptography & Security at [ITBA](https://www.itba.edu.ar/)
 
