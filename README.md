@@ -1,18 +1,18 @@
 ### Hey, I'm Tomas 👋
 
-**Co-Founder & CTO at [The Network](https://thenetwork.com)** — building the best People Search Engine.
+**Prev. Co-Founder & CTO at [The Network](https://thenetwork.com)**
 
-We aggregate scattered information across platforms and make it searchable, so anyone can discover the right people and be discovered.
+Aggregate scattered information across platforms and make it searchable, so anyone can discover the right people and be discovered.
 
-Based in San Francisco, CA. Originally from Buenos Aires, Argentina.
+San Francisco, CA <> Buenos Aires, Argentina.
 
 ---
 
-#### What I'm working on
+#### What I worked on
 
 - 🔍 **[The Network](https://thenetwork.com)** — People search engine for research and discovery *(Nov 2024 – Present)*
-- 🛠 Previously **Head of Data Engineering** at [Paretisa](https://paretisa.com) *(acquired by [Revelo](https://revelo.com))*
-- 🎓 Former **Assistant Professor** of Cryptography & Security at [ITBA](https://www.itba.edu.ar/)
+- 🛠 **Head of Data Engineering** at [Paretisa](https://paretisa.com) *(acquired by [Revelo](https://revelo.com))*
+- 🎓 **Assistant Professor** of Cryptography & Security at [ITBA](https://www.itba.edu.ar/)
 
 #### Tech
 
