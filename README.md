@@ -11,7 +11,7 @@ San Francisco, CA <> Buenos Aires, Argentina.
 #### What I worked on
 
 - 🎮 **[Trapitos](https://www.trapitos.xyz)** is a free 3D browser game set in Buenos Aires. You play a *trapito*, one of the people who wave a rag on the street, guide drivers into a parking spot and ask for a tip. I built it with TypeScript and three.js, and [the code is open source](https://github.com/tomcerdeira/trapitos) *(Dec 2026)*<br>
-  <a href="https://www.trapitos.xyz"><img src="https://www.trapitos.xyz/og.jpg" width="480" alt="Trapitos: a man waves a rag at a truck on a cobbled street in La Boca, Buenos Aires"></a>
+  <a href="https://www.trapitos.xyz"><img src="https://www.trapitos.xyz/og.jpg" width="240" alt="Trapitos: a man waves a rag at a truck on a cobbled street in La Boca, Buenos Aires"></a>
 - 🔍 **[The Network](https://thenetwork.com)** — People search engine for research and discovery *(Nov 2024 – Dec 2026)*
 - 🛠 **Head of Data Engineering** at [Paretisa](https://paretisa.com) *(acquired by [Revelo](https://revelo.com))*
 - 🎓 **Assistant Professor** of Cryptography & Security at [ITBA](https://www.itba.edu.ar/)
